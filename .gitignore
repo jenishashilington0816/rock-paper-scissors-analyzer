@@ -1,0 +1,13 @@
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Player data files
+players.csv
+players_backup.csv
+player_leaderboard.csv
+
+# Virtual environment
+.venv/
+venv/
